@@ -1,12 +1,12 @@
 {
-  "theme_color": "#3579f6",
+  "theme_color": "#4cb782",
   "background_color": "#ffffff",
   "display": "standalone",
   "scope": "/",
   "start_url": "/",
-  "name": "Plane | Accelerate software development with peace.",
-  "short_name": "Plane",
-  "description": "Plane accelerated the software development by order of magnitude for agencies and product companies.",
+  "name": "AgentFlow | Task manager for AI-built projects.",
+  "short_name": "AgentFlow",
+  "description": "AgentFlow task manager — plan work items, cycles, and product roadmaps for your AI-built projects.",
   "icons": [
     {
       "src": "/icon-192x192.png",
